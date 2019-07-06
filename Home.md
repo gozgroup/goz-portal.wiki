@@ -1,7 +1,7 @@
-* www.goz.com
-* www.blog.goz.com
-* www.cms.goz.com
-* www.im.goz.com
+* www.gozmen.com
+* www.blog.gozmen.com
+* www.cms.gozmen.com
+* www.im.gozmen.com
 
 ## 一、Goz主页
 www.goz.com
